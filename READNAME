@@ -1,0 +1,13 @@
+Nama : Adeavicka Madani
+Npm : 07352311102
+
+Deskripsi Program :
+Program ini dibuat menggunakan bahasa Dart dengan tujuan untuk menghitung gaji bersih seorang karyawan berdasarkan data yang dimasukkan, yaitu nama karyawan, jumlah jam kerja dalam seminggu, upah per jam, dan status karyawan apakah tetap atau kontrak. 
+Perhitungan gaji dilakukan dengan mengalikan jumlah jam kerja dan upah per jam untuk mendapatkan gaji kotor. 
+Selanjutnya, jika status karyawan adalah tetap, maka dikenakan potongan pajak sebesar 10%, sedangkan jika status karyawan adalah kontrak maka dikenakan potongan sebesar 5%. 
+Gaji bersih kemudian dihitung dari gaji kotor dikurangi pajak. Program ini akan menampilkan slip gaji sederhana yang berisi nama karyawan, gaji kotor, jumlah pajak, serta gaji bersih yang diterima.
+
+Instruksi Cara Kerja Program :
+Untuk menjalankan program ini, pengguna harus memastikan Dart SDK sudah terpasang pada perangkat. Setelah itu, kode program disimpan dalam sebuah file dengan ekstensi .dart, misalnya gaji.dart. 
+Program dapat dijalankan melalui terminal atau command prompt dengan masuk ke direktori tempat file disimpan, 
+lalu mengetikkan perintah dart run gaji.dart. Hasil perhitungan slip gaji akan langsung ditampilkan di layar.
